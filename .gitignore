@@ -1,0 +1,36 @@
+cd ~/chatbot-project
+
+cat > .gitignore << 'EOF'
+# Virtual Environment
+backend/venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Knowledge base files (optional - remove this line if you want to include them)
+backend/knowledge_base/*.txt
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+EOF
